@@ -1,0 +1,53 @@
+@import 'tailwindcss/base';
+@import './components/Typo.css';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  p {
+    @apply text-base font-normal text-white/60;
+  }
+  .h1 {
+    @apply font-wix text-[36px] font-medium text-primary sm:text-6xl lg:text-[80px];
+  }
+  .h2 {
+    @apply font-wix text-4xl font-medium text-primary sm:text-5xl lg:text-[56px];
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1 !important;
+}
+html {
+  scroll-behavior: smooth;
+}
+.bd {
+  border: 1px solid red;
+}
+.Atbg {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.no-scroll {
+  overflow: hidden;
+}
+.bgBlur {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.AtRadial {
+  background-image: radial-gradient(transparent, black 90%);
+}
+.hideScrollbar::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.hideScrollbar {
+  scrollbar-width: none !important;
+}
